@@ -2,7 +2,7 @@
 
 I build software with a squad of AI agents: an analyst, developers, a reviewer and DevOps working through
 stages, review gates and a preview environment for every branch. I set the specs and the architecture and
-accept the result. Over the last year: 5,000+ agent runs and 160+ accepted pull requests.
+accept the result. An internal leave-planning service built this way had a working first version in a day and was rolled out company-wide; the setup itself is being adopted as a standard across the group of companies.
 
 Before that I spent nine years in web development and led an e-commerce network of 100+ sites on one codebase.
 Stack: TypeScript, Node.js, Vue/Nuxt, PostgreSQL, Docker; Python when the task needs it.
